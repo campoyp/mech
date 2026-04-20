@@ -1,0 +1,20 @@
+﻿name: news_sentiment
+author: campoyp
+version: 0.1.0
+type: custom
+description: >
+  News Sentiment Analysis for prediction market resolution.
+  Fetches recent RSS news and uses Claude claude-sonnet-4-6 to evaluate
+  binary market questions, returning bull_probability, confidence, and reasoning.
+license: Apache-2.0
+aea_version: '>=1.0.0, <2.0.0'
+fingerprint: {}
+fingerprint_ignore_patterns: []
+entry_point: news_sentiment.py
+callable: run
+dependencies:
+  anthropic:
+    version: '>=0.18.0'
+tool_names:
+  - news-sentiment-analysis
+  - news_sentiment_analysis
