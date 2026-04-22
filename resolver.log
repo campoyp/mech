@@ -1,0 +1,1439 @@
+nohup: ignoring input
+01:40:17 [INFO] __main__ — ============================================================
+01:40:17 [INFO] __main__ —   Omen Resolver — iniciado
+01:40:17 [INFO] __main__ —   Operador     : 0xA4c1A920FF4b62c915B667288168f96b9fFf5a9B
+01:40:17 [INFO] __main__ —   Bond         : 0.100 XDAI
+01:40:17 [INFO] __main__ —   Modo disputa : ON ✓ (max: 0.50 XDAI, min conf: 95%)
+01:40:17 [INFO] __main__ —   DRY RUN      : False
+01:40:17 [INFO] __main__ — ============================================================
+01:40:17 [INFO] __main__ — Balance: 5.2056 XDAI
+01:40:17 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+01:40:18 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+01:40:31 [INFO] resolver.omen — Logs totales obtenidos: 3727
+01:40:31 [INFO] resolver.omen — LogNewQuestion events: 0
+01:40:31 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+01:40:31 [INFO] __main__ — Mercados nuevos a evaluar: 0
+01:40:31 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+01:40:34 [INFO] resolver.omen — LogNewAnswer events: 0
+01:40:34 [INFO] resolver.omen — Candidatos a disputar: 0
+01:40:34 [INFO] __main__ — Candidatos a disputar: 0
+01:40:34 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+01:45:34 [INFO] __main__ — Balance: 5.2056 XDAI
+01:45:34 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+01:45:35 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+01:45:48 [INFO] resolver.omen — Logs totales obtenidos: 3727
+01:45:48 [INFO] resolver.omen — LogNewQuestion events: 0
+01:45:48 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+01:45:48 [INFO] __main__ — Mercados nuevos a evaluar: 0
+01:45:48 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+01:45:51 [INFO] resolver.omen — LogNewAnswer events: 0
+01:45:51 [INFO] resolver.omen — Candidatos a disputar: 0
+01:45:51 [INFO] __main__ — Candidatos a disputar: 0
+01:45:51 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+01:50:51 [INFO] __main__ — Balance: 5.2056 XDAI
+01:50:51 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+01:50:51 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+01:51:04 [INFO] resolver.omen — Logs totales obtenidos: 3731
+01:51:04 [INFO] resolver.omen — LogNewQuestion events: 0
+01:51:04 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+01:51:04 [INFO] __main__ — Mercados nuevos a evaluar: 0
+01:51:04 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+01:51:06 [INFO] resolver.omen — LogNewAnswer events: 0
+01:51:06 [INFO] resolver.omen — Candidatos a disputar: 0
+01:51:06 [INFO] __main__ — Candidatos a disputar: 0
+01:51:06 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+01:56:06 [INFO] __main__ — Balance: 5.2056 XDAI
+01:56:06 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+01:56:07 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+01:56:20 [INFO] resolver.omen — Logs totales obtenidos: 3735
+01:56:20 [INFO] resolver.omen — LogNewQuestion events: 0
+01:56:20 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+01:56:20 [INFO] __main__ — Mercados nuevos a evaluar: 0
+01:56:20 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+01:56:23 [INFO] resolver.omen — LogNewAnswer events: 0
+01:56:23 [INFO] resolver.omen — Candidatos a disputar: 0
+01:56:23 [INFO] __main__ — Candidatos a disputar: 0
+01:56:23 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:01:23 [INFO] __main__ — Balance: 5.2056 XDAI
+02:01:23 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:01:24 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:01:37 [INFO] resolver.omen — Logs totales obtenidos: 3738
+02:01:37 [INFO] resolver.omen — LogNewQuestion events: 0
+02:01:37 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:01:37 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:01:37 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:01:39 [INFO] resolver.omen — LogNewAnswer events: 0
+02:01:39 [INFO] resolver.omen — Candidatos a disputar: 0
+02:01:39 [INFO] __main__ — Candidatos a disputar: 0
+02:01:39 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:06:39 [INFO] __main__ — Balance: 5.2056 XDAI
+02:06:39 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:06:40 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:06:54 [INFO] resolver.omen — Logs totales obtenidos: 3740
+02:06:54 [INFO] resolver.omen — LogNewQuestion events: 0
+02:06:54 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:06:54 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:06:54 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:06:56 [INFO] resolver.omen — LogNewAnswer events: 0
+02:06:56 [INFO] resolver.omen — Candidatos a disputar: 0
+02:06:56 [INFO] __main__ — Candidatos a disputar: 0
+02:06:56 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:11:57 [INFO] __main__ — Balance: 5.2056 XDAI
+02:11:57 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:11:57 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:12:12 [INFO] resolver.omen — Logs totales obtenidos: 3745
+02:12:12 [INFO] resolver.omen — LogNewQuestion events: 0
+02:12:12 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:12:12 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:12:12 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:12:15 [INFO] resolver.omen — LogNewAnswer events: 0
+02:12:15 [INFO] resolver.omen — Candidatos a disputar: 0
+02:12:15 [INFO] __main__ — Candidatos a disputar: 0
+02:12:15 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:17:15 [INFO] __main__ — Balance: 5.2056 XDAI
+02:17:15 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:17:15 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:17:29 [INFO] resolver.omen — Logs totales obtenidos: 3747
+02:17:29 [INFO] resolver.omen — LogNewQuestion events: 0
+02:17:29 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:17:29 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:17:29 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:17:33 [INFO] resolver.omen — LogNewAnswer events: 0
+02:17:33 [INFO] resolver.omen — Candidatos a disputar: 0
+02:17:33 [INFO] __main__ — Candidatos a disputar: 0
+02:17:33 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:22:33 [INFO] __main__ — Balance: 5.2056 XDAI
+02:22:33 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:22:33 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:22:47 [INFO] resolver.omen — Logs totales obtenidos: 3750
+02:22:47 [INFO] resolver.omen — LogNewQuestion events: 0
+02:22:47 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:22:47 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:22:48 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:22:50 [INFO] resolver.omen — LogNewAnswer events: 0
+02:22:50 [INFO] resolver.omen — Candidatos a disputar: 0
+02:22:50 [INFO] __main__ — Candidatos a disputar: 0
+02:22:50 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:27:50 [INFO] __main__ — Balance: 5.2056 XDAI
+02:27:50 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:27:51 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:28:04 [INFO] resolver.omen — Logs totales obtenidos: 3754
+02:28:04 [INFO] resolver.omen — LogNewQuestion events: 0
+02:28:04 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:28:04 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:28:05 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:28:07 [INFO] resolver.omen — LogNewAnswer events: 0
+02:28:07 [INFO] resolver.omen — Candidatos a disputar: 0
+02:28:07 [INFO] __main__ — Candidatos a disputar: 0
+02:28:07 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:33:07 [INFO] __main__ — Balance: 5.2056 XDAI
+02:33:07 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:33:08 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:33:23 [INFO] resolver.omen — Logs totales obtenidos: 3758
+02:33:23 [INFO] resolver.omen — LogNewQuestion events: 0
+02:33:23 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:33:23 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:33:23 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:33:26 [INFO] resolver.omen — LogNewAnswer events: 0
+02:33:26 [INFO] resolver.omen — Candidatos a disputar: 0
+02:33:26 [INFO] __main__ — Candidatos a disputar: 0
+02:33:26 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:38:26 [INFO] __main__ — Balance: 5.2056 XDAI
+02:38:26 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:38:27 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:38:40 [INFO] resolver.omen — Logs totales obtenidos: 3760
+02:38:40 [INFO] resolver.omen — LogNewQuestion events: 0
+02:38:40 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:38:40 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:38:40 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:38:43 [INFO] resolver.omen — LogNewAnswer events: 0
+02:38:43 [INFO] resolver.omen — Candidatos a disputar: 0
+02:38:43 [INFO] __main__ — Candidatos a disputar: 0
+02:38:43 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:43:43 [INFO] __main__ — Balance: 5.2056 XDAI
+02:43:43 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:43:44 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:43:57 [INFO] resolver.omen — Logs totales obtenidos: 3763
+02:43:57 [INFO] resolver.omen — LogNewQuestion events: 0
+02:43:57 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:43:57 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:43:57 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:43:59 [INFO] resolver.omen — LogNewAnswer events: 0
+02:43:59 [INFO] resolver.omen — Candidatos a disputar: 0
+02:43:59 [INFO] __main__ — Candidatos a disputar: 0
+02:43:59 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:48:59 [INFO] __main__ — Balance: 5.2056 XDAI
+02:48:59 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:49:00 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:49:12 [INFO] resolver.omen — Logs totales obtenidos: 3766
+02:49:12 [INFO] resolver.omen — LogNewQuestion events: 0
+02:49:12 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:49:12 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:49:12 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:49:15 [INFO] resolver.omen — LogNewAnswer events: 0
+02:49:15 [INFO] resolver.omen — Candidatos a disputar: 0
+02:49:15 [INFO] __main__ — Candidatos a disputar: 0
+02:49:15 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:54:15 [INFO] __main__ — Balance: 5.2056 XDAI
+02:54:15 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:54:15 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:54:29 [INFO] resolver.omen — Logs totales obtenidos: 3769
+02:54:29 [INFO] resolver.omen — LogNewQuestion events: 0
+02:54:29 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:54:29 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:54:29 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:54:32 [INFO] resolver.omen — LogNewAnswer events: 0
+02:54:32 [INFO] resolver.omen — Candidatos a disputar: 0
+02:54:32 [INFO] __main__ — Candidatos a disputar: 0
+02:54:32 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+02:59:32 [INFO] __main__ — Balance: 5.2056 XDAI
+02:59:32 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+02:59:32 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+02:59:46 [INFO] resolver.omen — Logs totales obtenidos: 3771
+02:59:46 [INFO] resolver.omen — LogNewQuestion events: 0
+02:59:46 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+02:59:46 [INFO] __main__ — Mercados nuevos a evaluar: 0
+02:59:46 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+02:59:49 [INFO] resolver.omen — LogNewAnswer events: 0
+02:59:49 [INFO] resolver.omen — Candidatos a disputar: 0
+02:59:49 [INFO] __main__ — Candidatos a disputar: 0
+02:59:49 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:04:49 [INFO] __main__ — Balance: 5.2056 XDAI
+03:04:49 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:04:50 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:05:05 [INFO] resolver.omen — Logs totales obtenidos: 3774
+03:05:05 [INFO] resolver.omen — LogNewQuestion events: 0
+03:05:05 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:05:05 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:05:05 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:05:09 [INFO] resolver.omen — LogNewAnswer events: 0
+03:05:09 [INFO] resolver.omen — Candidatos a disputar: 0
+03:05:09 [INFO] __main__ — Candidatos a disputar: 0
+03:05:09 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:10:09 [INFO] __main__ — Balance: 5.2056 XDAI
+03:10:09 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:10:09 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:10:24 [INFO] resolver.omen — Logs totales obtenidos: 3778
+03:10:24 [INFO] resolver.omen — LogNewQuestion events: 0
+03:10:24 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:10:24 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:10:24 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:10:27 [INFO] resolver.omen — LogNewAnswer events: 0
+03:10:27 [INFO] resolver.omen — Candidatos a disputar: 0
+03:10:27 [INFO] __main__ — Candidatos a disputar: 0
+03:10:27 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:15:28 [INFO] __main__ — Balance: 5.2056 XDAI
+03:15:28 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:15:28 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:15:43 [INFO] resolver.omen — Logs totales obtenidos: 3780
+03:15:43 [INFO] resolver.omen — LogNewQuestion events: 0
+03:15:43 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:15:43 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:15:44 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:15:47 [INFO] resolver.omen — LogNewAnswer events: 0
+03:15:47 [INFO] resolver.omen — Candidatos a disputar: 0
+03:15:47 [INFO] __main__ — Candidatos a disputar: 0
+03:15:47 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:20:47 [INFO] __main__ — Balance: 5.2056 XDAI
+03:20:47 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:20:47 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:21:03 [INFO] resolver.omen — Logs totales obtenidos: 3784
+03:21:03 [INFO] resolver.omen — LogNewQuestion events: 0
+03:21:03 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:21:03 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:21:03 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:21:06 [INFO] resolver.omen — LogNewAnswer events: 0
+03:21:06 [INFO] resolver.omen — Candidatos a disputar: 0
+03:21:06 [INFO] __main__ — Candidatos a disputar: 0
+03:21:06 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:26:06 [INFO] __main__ — Balance: 5.2056 XDAI
+03:26:06 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:26:06 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:26:21 [INFO] resolver.omen — Logs totales obtenidos: 3786
+03:26:21 [INFO] resolver.omen — LogNewQuestion events: 0
+03:26:21 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:26:21 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:26:21 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:26:24 [INFO] resolver.omen — LogNewAnswer events: 0
+03:26:24 [INFO] resolver.omen — Candidatos a disputar: 0
+03:26:24 [INFO] __main__ — Candidatos a disputar: 0
+03:26:24 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:31:24 [INFO] __main__ — Balance: 5.2056 XDAI
+03:31:24 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:31:24 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:31:39 [INFO] resolver.omen — Logs totales obtenidos: 3787
+03:31:39 [INFO] resolver.omen — LogNewQuestion events: 0
+03:31:39 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:31:39 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:31:39 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:31:42 [INFO] resolver.omen — LogNewAnswer events: 0
+03:31:42 [INFO] resolver.omen — Candidatos a disputar: 0
+03:31:42 [INFO] __main__ — Candidatos a disputar: 0
+03:31:42 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:36:42 [INFO] __main__ — Balance: 5.2056 XDAI
+03:36:42 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:36:42 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:36:57 [INFO] resolver.omen — Logs totales obtenidos: 3788
+03:36:57 [INFO] resolver.omen — LogNewQuestion events: 0
+03:36:57 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:36:57 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:36:57 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:37:00 [INFO] resolver.omen — LogNewAnswer events: 0
+03:37:00 [INFO] resolver.omen — Candidatos a disputar: 0
+03:37:00 [INFO] __main__ — Candidatos a disputar: 0
+03:37:00 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:42:00 [INFO] __main__ — Balance: 5.2056 XDAI
+03:42:00 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:42:01 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:42:15 [INFO] resolver.omen — Logs totales obtenidos: 3788
+03:42:15 [INFO] resolver.omen — LogNewQuestion events: 0
+03:42:15 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:42:15 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:42:15 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:42:18 [INFO] resolver.omen — LogNewAnswer events: 0
+03:42:18 [INFO] resolver.omen — Candidatos a disputar: 0
+03:42:18 [INFO] __main__ — Candidatos a disputar: 0
+03:42:18 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:47:18 [INFO] __main__ — Balance: 5.2056 XDAI
+03:47:18 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:47:19 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:47:34 [INFO] resolver.omen — Logs totales obtenidos: 3788
+03:47:34 [INFO] resolver.omen — LogNewQuestion events: 0
+03:47:34 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:47:34 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:47:34 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:47:37 [INFO] resolver.omen — LogNewAnswer events: 0
+03:47:37 [INFO] resolver.omen — Candidatos a disputar: 0
+03:47:37 [INFO] __main__ — Candidatos a disputar: 0
+03:47:37 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:52:37 [INFO] __main__ — Balance: 5.2056 XDAI
+03:52:37 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:52:38 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:52:54 [INFO] resolver.omen — Logs totales obtenidos: 3789
+03:52:54 [INFO] resolver.omen — LogNewQuestion events: 0
+03:52:54 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:52:54 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:52:54 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:52:58 [INFO] resolver.omen — LogNewAnswer events: 0
+03:52:58 [INFO] resolver.omen — Candidatos a disputar: 0
+03:52:58 [INFO] __main__ — Candidatos a disputar: 0
+03:52:58 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+03:57:58 [INFO] __main__ — Balance: 5.2056 XDAI
+03:57:58 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+03:57:58 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+03:58:13 [INFO] resolver.omen — Logs totales obtenidos: 3790
+03:58:13 [INFO] resolver.omen — LogNewQuestion events: 0
+03:58:13 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+03:58:13 [INFO] __main__ — Mercados nuevos a evaluar: 0
+03:58:13 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+03:58:16 [INFO] resolver.omen — LogNewAnswer events: 0
+03:58:16 [INFO] resolver.omen — Candidatos a disputar: 0
+03:58:16 [INFO] __main__ — Candidatos a disputar: 0
+03:58:16 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:03:16 [INFO] __main__ — Balance: 5.2056 XDAI
+04:03:16 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:03:17 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:03:33 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:03:33 [INFO] resolver.omen — LogNewQuestion events: 0
+04:03:33 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:03:33 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:03:34 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:03:37 [INFO] resolver.omen — LogNewAnswer events: 0
+04:03:37 [INFO] resolver.omen — Candidatos a disputar: 0
+04:03:37 [INFO] __main__ — Candidatos a disputar: 0
+04:03:37 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:08:37 [INFO] __main__ — Balance: 5.2056 XDAI
+04:08:37 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:08:38 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:08:54 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:08:54 [INFO] resolver.omen — LogNewQuestion events: 0
+04:08:54 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:08:54 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:08:54 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:08:57 [INFO] resolver.omen — LogNewAnswer events: 0
+04:08:57 [INFO] resolver.omen — Candidatos a disputar: 0
+04:08:57 [INFO] __main__ — Candidatos a disputar: 0
+04:08:57 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:13:57 [INFO] __main__ — Balance: 5.2056 XDAI
+04:13:57 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:13:58 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:14:13 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:14:13 [INFO] resolver.omen — LogNewQuestion events: 0
+04:14:13 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:14:13 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:14:13 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:14:16 [INFO] resolver.omen — LogNewAnswer events: 0
+04:14:16 [INFO] resolver.omen — Candidatos a disputar: 0
+04:14:16 [INFO] __main__ — Candidatos a disputar: 0
+04:14:16 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:19:16 [INFO] __main__ — Balance: 5.2056 XDAI
+04:19:16 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:19:17 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:19:31 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:19:31 [INFO] resolver.omen — LogNewQuestion events: 0
+04:19:31 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:19:31 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:19:31 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:19:34 [INFO] resolver.omen — LogNewAnswer events: 0
+04:19:34 [INFO] resolver.omen — Candidatos a disputar: 0
+04:19:34 [INFO] __main__ — Candidatos a disputar: 0
+04:19:34 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:24:34 [INFO] __main__ — Balance: 5.2056 XDAI
+04:24:34 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:24:34 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:24:49 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:24:49 [INFO] resolver.omen — LogNewQuestion events: 0
+04:24:49 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:24:49 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:24:49 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:24:52 [INFO] resolver.omen — LogNewAnswer events: 0
+04:24:52 [INFO] resolver.omen — Candidatos a disputar: 0
+04:24:52 [INFO] __main__ — Candidatos a disputar: 0
+04:24:52 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:29:52 [INFO] __main__ — Balance: 5.2056 XDAI
+04:29:52 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:29:53 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:30:08 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:30:08 [INFO] resolver.omen — LogNewQuestion events: 0
+04:30:08 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:30:08 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:30:08 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:30:11 [INFO] resolver.omen — LogNewAnswer events: 0
+04:30:11 [INFO] resolver.omen — Candidatos a disputar: 0
+04:30:11 [INFO] __main__ — Candidatos a disputar: 0
+04:30:11 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:35:11 [INFO] __main__ — Balance: 5.2056 XDAI
+04:35:11 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:35:12 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:35:27 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:35:27 [INFO] resolver.omen — LogNewQuestion events: 0
+04:35:27 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:35:27 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:35:27 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:35:30 [INFO] resolver.omen — LogNewAnswer events: 0
+04:35:30 [INFO] resolver.omen — Candidatos a disputar: 0
+04:35:30 [INFO] __main__ — Candidatos a disputar: 0
+04:35:30 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:40:30 [INFO] __main__ — Balance: 5.2056 XDAI
+04:40:30 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:40:30 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:40:47 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:40:47 [INFO] resolver.omen — LogNewQuestion events: 0
+04:40:47 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:40:47 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:40:47 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:40:50 [INFO] resolver.omen — LogNewAnswer events: 0
+04:40:50 [INFO] resolver.omen — Candidatos a disputar: 0
+04:40:50 [INFO] __main__ — Candidatos a disputar: 0
+04:40:50 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:45:50 [INFO] __main__ — Balance: 5.2056 XDAI
+04:45:50 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:45:51 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:46:05 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:46:05 [INFO] resolver.omen — LogNewQuestion events: 0
+04:46:05 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:46:05 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:46:05 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:46:08 [INFO] resolver.omen — LogNewAnswer events: 0
+04:46:08 [INFO] resolver.omen — Candidatos a disputar: 0
+04:46:08 [INFO] __main__ — Candidatos a disputar: 0
+04:46:08 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:51:08 [INFO] __main__ — Balance: 5.2056 XDAI
+04:51:08 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:51:09 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:51:23 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:51:23 [INFO] resolver.omen — LogNewQuestion events: 0
+04:51:23 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:51:23 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:51:23 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:51:26 [INFO] resolver.omen — LogNewAnswer events: 0
+04:51:26 [INFO] resolver.omen — Candidatos a disputar: 0
+04:51:26 [INFO] __main__ — Candidatos a disputar: 0
+04:51:26 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+04:56:26 [INFO] __main__ — Balance: 5.2056 XDAI
+04:56:26 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+04:56:27 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+04:56:42 [INFO] resolver.omen — Logs totales obtenidos: 3791
+04:56:42 [INFO] resolver.omen — LogNewQuestion events: 0
+04:56:42 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+04:56:42 [INFO] __main__ — Mercados nuevos a evaluar: 0
+04:56:42 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+04:56:45 [INFO] resolver.omen — LogNewAnswer events: 0
+04:56:45 [INFO] resolver.omen — Candidatos a disputar: 0
+04:56:45 [INFO] __main__ — Candidatos a disputar: 0
+04:56:45 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:01:45 [INFO] __main__ — Balance: 5.2056 XDAI
+05:01:45 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:01:45 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:02:00 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:02:00 [INFO] resolver.omen — LogNewQuestion events: 0
+05:02:00 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:02:00 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:02:00 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:02:03 [INFO] resolver.omen — LogNewAnswer events: 0
+05:02:03 [INFO] resolver.omen — Candidatos a disputar: 0
+05:02:03 [INFO] __main__ — Candidatos a disputar: 0
+05:02:03 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:07:03 [INFO] __main__ — Balance: 5.2056 XDAI
+05:07:03 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:07:04 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:07:19 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:07:19 [INFO] resolver.omen — LogNewQuestion events: 0
+05:07:19 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:07:19 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:07:19 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:07:22 [INFO] resolver.omen — LogNewAnswer events: 0
+05:07:22 [INFO] resolver.omen — Candidatos a disputar: 0
+05:07:22 [INFO] __main__ — Candidatos a disputar: 0
+05:07:22 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:12:22 [INFO] __main__ — Balance: 5.2056 XDAI
+05:12:22 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:12:23 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:12:37 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:12:37 [INFO] resolver.omen — LogNewQuestion events: 0
+05:12:37 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:12:37 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:12:38 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:12:40 [INFO] resolver.omen — LogNewAnswer events: 0
+05:12:40 [INFO] resolver.omen — Candidatos a disputar: 0
+05:12:40 [INFO] __main__ — Candidatos a disputar: 0
+05:12:40 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:17:41 [INFO] __main__ — Balance: 5.2056 XDAI
+05:17:41 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:17:41 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:17:57 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:17:57 [INFO] resolver.omen — LogNewQuestion events: 0
+05:17:57 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:17:57 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:17:57 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:18:00 [INFO] resolver.omen — LogNewAnswer events: 0
+05:18:00 [INFO] resolver.omen — Candidatos a disputar: 0
+05:18:00 [INFO] __main__ — Candidatos a disputar: 0
+05:18:00 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:23:00 [INFO] __main__ — Balance: 5.2056 XDAI
+05:23:00 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:23:01 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:23:17 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:23:17 [INFO] resolver.omen — LogNewQuestion events: 0
+05:23:17 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:23:17 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:23:17 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:23:19 [INFO] resolver.omen — LogNewAnswer events: 0
+05:23:19 [INFO] resolver.omen — Candidatos a disputar: 0
+05:23:19 [INFO] __main__ — Candidatos a disputar: 0
+05:23:19 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:28:20 [INFO] __main__ — Balance: 5.2056 XDAI
+05:28:20 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:28:20 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:28:35 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:28:35 [INFO] resolver.omen — LogNewQuestion events: 0
+05:28:35 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:28:35 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:28:35 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:28:38 [INFO] resolver.omen — LogNewAnswer events: 0
+05:28:38 [INFO] resolver.omen — Candidatos a disputar: 0
+05:28:38 [INFO] __main__ — Candidatos a disputar: 0
+05:28:38 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:33:38 [INFO] __main__ — Balance: 5.2056 XDAI
+05:33:38 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:33:39 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:33:53 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:33:53 [INFO] resolver.omen — LogNewQuestion events: 0
+05:33:53 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:33:53 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:33:53 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:33:56 [INFO] resolver.omen — LogNewAnswer events: 0
+05:33:56 [INFO] resolver.omen — Candidatos a disputar: 0
+05:33:56 [INFO] __main__ — Candidatos a disputar: 0
+05:33:56 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:38:56 [INFO] __main__ — Balance: 5.2056 XDAI
+05:38:56 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:38:57 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:39:12 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:39:12 [INFO] resolver.omen — LogNewQuestion events: 0
+05:39:12 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:39:12 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:39:12 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:39:15 [INFO] resolver.omen — LogNewAnswer events: 0
+05:39:15 [INFO] resolver.omen — Candidatos a disputar: 0
+05:39:15 [INFO] __main__ — Candidatos a disputar: 0
+05:39:15 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:44:15 [INFO] __main__ — Balance: 5.2056 XDAI
+05:44:15 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:44:16 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:44:30 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:44:30 [INFO] resolver.omen — LogNewQuestion events: 0
+05:44:30 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:44:30 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:44:30 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:44:33 [INFO] resolver.omen — LogNewAnswer events: 0
+05:44:33 [INFO] resolver.omen — Candidatos a disputar: 0
+05:44:33 [INFO] __main__ — Candidatos a disputar: 0
+05:44:33 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:49:34 [INFO] __main__ — Balance: 5.2056 XDAI
+05:49:34 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:49:34 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:49:50 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:49:50 [INFO] resolver.omen — LogNewQuestion events: 0
+05:49:50 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:49:50 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:49:50 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:49:53 [INFO] resolver.omen — LogNewAnswer events: 0
+05:49:53 [INFO] resolver.omen — Candidatos a disputar: 0
+05:49:53 [INFO] __main__ — Candidatos a disputar: 0
+05:49:53 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+05:54:53 [INFO] __main__ — Balance: 5.2056 XDAI
+05:54:53 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+05:54:54 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+05:55:08 [INFO] resolver.omen — Logs totales obtenidos: 3791
+05:55:08 [INFO] resolver.omen — LogNewQuestion events: 0
+05:55:08 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+05:55:08 [INFO] __main__ — Mercados nuevos a evaluar: 0
+05:55:09 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+05:55:11 [INFO] resolver.omen — LogNewAnswer events: 0
+05:55:11 [INFO] resolver.omen — Candidatos a disputar: 0
+05:55:11 [INFO] __main__ — Candidatos a disputar: 0
+05:55:11 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:00:11 [INFO] __main__ — Balance: 5.2056 XDAI
+06:00:11 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:00:12 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:00:28 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:00:28 [INFO] resolver.omen — LogNewQuestion events: 0
+06:00:28 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:00:28 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:00:28 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:00:31 [INFO] resolver.omen — LogNewAnswer events: 0
+06:00:31 [INFO] resolver.omen — Candidatos a disputar: 0
+06:00:31 [INFO] __main__ — Candidatos a disputar: 0
+06:00:31 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:05:31 [INFO] __main__ — Balance: 5.2056 XDAI
+06:05:31 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:05:32 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:05:48 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:05:48 [INFO] resolver.omen — LogNewQuestion events: 0
+06:05:48 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:05:48 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:05:48 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:05:51 [INFO] resolver.omen — LogNewAnswer events: 0
+06:05:51 [INFO] resolver.omen — Candidatos a disputar: 0
+06:05:51 [INFO] __main__ — Candidatos a disputar: 0
+06:05:51 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:10:51 [INFO] __main__ — Balance: 5.2056 XDAI
+06:10:51 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:10:52 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:11:07 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:11:07 [INFO] resolver.omen — LogNewQuestion events: 0
+06:11:07 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:11:07 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:11:07 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:11:10 [INFO] resolver.omen — LogNewAnswer events: 0
+06:11:10 [INFO] resolver.omen — Candidatos a disputar: 0
+06:11:10 [INFO] __main__ — Candidatos a disputar: 0
+06:11:10 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:16:10 [INFO] __main__ — Balance: 5.2056 XDAI
+06:16:10 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:16:11 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:16:26 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:16:26 [INFO] resolver.omen — LogNewQuestion events: 0
+06:16:26 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:16:26 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:16:26 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:16:29 [INFO] resolver.omen — LogNewAnswer events: 0
+06:16:29 [INFO] resolver.omen — Candidatos a disputar: 0
+06:16:29 [INFO] __main__ — Candidatos a disputar: 0
+06:16:29 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:21:29 [INFO] __main__ — Balance: 5.2056 XDAI
+06:21:29 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:21:30 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:21:44 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:21:44 [INFO] resolver.omen — LogNewQuestion events: 0
+06:21:44 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:21:44 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:21:44 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:21:47 [INFO] resolver.omen — LogNewAnswer events: 0
+06:21:47 [INFO] resolver.omen — Candidatos a disputar: 0
+06:21:47 [INFO] __main__ — Candidatos a disputar: 0
+06:21:47 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:26:47 [INFO] __main__ — Balance: 5.2056 XDAI
+06:26:47 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:26:48 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:27:03 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:27:03 [INFO] resolver.omen — LogNewQuestion events: 0
+06:27:03 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:27:03 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:27:03 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:27:05 [INFO] resolver.omen — LogNewAnswer events: 0
+06:27:05 [INFO] resolver.omen — Candidatos a disputar: 0
+06:27:05 [INFO] __main__ — Candidatos a disputar: 0
+06:27:05 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:32:05 [INFO] __main__ — Balance: 5.2056 XDAI
+06:32:05 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:32:07 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:32:21 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:32:21 [INFO] resolver.omen — LogNewQuestion events: 0
+06:32:21 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:32:21 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:32:21 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:32:24 [INFO] resolver.omen — LogNewAnswer events: 0
+06:32:24 [INFO] resolver.omen — Candidatos a disputar: 0
+06:32:24 [INFO] __main__ — Candidatos a disputar: 0
+06:32:24 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:37:24 [INFO] __main__ — Balance: 5.2056 XDAI
+06:37:24 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:37:24 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:37:40 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:37:40 [INFO] resolver.omen — LogNewQuestion events: 0
+06:37:40 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:37:40 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:37:40 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:37:43 [INFO] resolver.omen — LogNewAnswer events: 0
+06:37:43 [INFO] resolver.omen — Candidatos a disputar: 0
+06:37:43 [INFO] __main__ — Candidatos a disputar: 0
+06:37:43 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:42:43 [INFO] __main__ — Balance: 5.2056 XDAI
+06:42:43 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:42:44 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:43:00 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:43:00 [INFO] resolver.omen — LogNewQuestion events: 0
+06:43:00 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:43:00 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:43:00 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:43:03 [INFO] resolver.omen — LogNewAnswer events: 0
+06:43:03 [INFO] resolver.omen — Candidatos a disputar: 0
+06:43:03 [INFO] __main__ — Candidatos a disputar: 0
+06:43:03 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:48:03 [INFO] __main__ — Balance: 5.2056 XDAI
+06:48:03 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:48:04 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:48:19 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:48:19 [INFO] resolver.omen — LogNewQuestion events: 0
+06:48:19 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:48:19 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:48:19 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:48:22 [INFO] resolver.omen — LogNewAnswer events: 0
+06:48:22 [INFO] resolver.omen — Candidatos a disputar: 0
+06:48:22 [INFO] __main__ — Candidatos a disputar: 0
+06:48:22 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:53:22 [INFO] __main__ — Balance: 5.2056 XDAI
+06:53:22 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:53:23 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:53:38 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:53:38 [INFO] resolver.omen — LogNewQuestion events: 0
+06:53:38 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:53:38 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:53:38 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:53:40 [INFO] resolver.omen — LogNewAnswer events: 0
+06:53:40 [INFO] resolver.omen — Candidatos a disputar: 0
+06:53:40 [INFO] __main__ — Candidatos a disputar: 0
+06:53:40 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+06:58:41 [INFO] __main__ — Balance: 5.2056 XDAI
+06:58:41 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+06:58:41 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+06:58:56 [INFO] resolver.omen — Logs totales obtenidos: 3791
+06:58:56 [INFO] resolver.omen — LogNewQuestion events: 0
+06:58:56 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+06:58:56 [INFO] __main__ — Mercados nuevos a evaluar: 0
+06:58:56 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+06:58:59 [INFO] resolver.omen — LogNewAnswer events: 0
+06:58:59 [INFO] resolver.omen — Candidatos a disputar: 0
+06:58:59 [INFO] __main__ — Candidatos a disputar: 0
+06:58:59 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:03:59 [INFO] __main__ — Balance: 5.2056 XDAI
+07:03:59 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:04:00 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:04:14 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:04:14 [INFO] resolver.omen — LogNewQuestion events: 0
+07:04:14 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:04:14 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:04:14 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:04:17 [INFO] resolver.omen — LogNewAnswer events: 0
+07:04:17 [INFO] resolver.omen — Candidatos a disputar: 0
+07:04:17 [INFO] __main__ — Candidatos a disputar: 0
+07:04:17 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:09:17 [INFO] __main__ — Balance: 5.2056 XDAI
+07:09:17 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:09:18 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:09:33 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:09:33 [INFO] resolver.omen — LogNewQuestion events: 0
+07:09:33 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:09:33 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:09:33 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:09:36 [INFO] resolver.omen — LogNewAnswer events: 0
+07:09:36 [INFO] resolver.omen — Candidatos a disputar: 0
+07:09:36 [INFO] __main__ — Candidatos a disputar: 0
+07:09:36 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:14:36 [INFO] __main__ — Balance: 5.2056 XDAI
+07:14:36 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:14:36 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:14:51 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:14:51 [INFO] resolver.omen — LogNewQuestion events: 0
+07:14:51 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:14:51 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:14:51 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:14:54 [INFO] resolver.omen — LogNewAnswer events: 0
+07:14:54 [INFO] resolver.omen — Candidatos a disputar: 0
+07:14:54 [INFO] __main__ — Candidatos a disputar: 0
+07:14:54 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:19:54 [INFO] __main__ — Balance: 5.2056 XDAI
+07:19:54 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:19:55 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:20:11 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:20:11 [INFO] resolver.omen — LogNewQuestion events: 0
+07:20:11 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:20:11 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:20:11 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:20:14 [INFO] resolver.omen — LogNewAnswer events: 0
+07:20:14 [INFO] resolver.omen — Candidatos a disputar: 0
+07:20:14 [INFO] __main__ — Candidatos a disputar: 0
+07:20:14 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:25:14 [INFO] __main__ — Balance: 5.2056 XDAI
+07:25:14 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:25:15 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:25:29 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:25:29 [INFO] resolver.omen — LogNewQuestion events: 0
+07:25:29 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:25:29 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:25:29 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:25:32 [INFO] resolver.omen — LogNewAnswer events: 0
+07:25:32 [INFO] resolver.omen — Candidatos a disputar: 0
+07:25:32 [INFO] __main__ — Candidatos a disputar: 0
+07:25:32 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:30:33 [INFO] __main__ — Balance: 5.2056 XDAI
+07:30:33 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:30:33 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:30:48 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:30:48 [INFO] resolver.omen — LogNewQuestion events: 0
+07:30:48 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:30:48 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:30:48 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:30:51 [INFO] resolver.omen — LogNewAnswer events: 0
+07:30:51 [INFO] resolver.omen — Candidatos a disputar: 0
+07:30:51 [INFO] __main__ — Candidatos a disputar: 0
+07:30:51 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:35:51 [INFO] __main__ — Balance: 5.2056 XDAI
+07:35:51 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:35:52 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:36:08 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:36:08 [INFO] resolver.omen — LogNewQuestion events: 0
+07:36:08 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:36:08 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:36:08 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:36:11 [INFO] resolver.omen — LogNewAnswer events: 0
+07:36:11 [INFO] resolver.omen — Candidatos a disputar: 0
+07:36:11 [INFO] __main__ — Candidatos a disputar: 0
+07:36:11 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:41:11 [INFO] __main__ — Balance: 5.2056 XDAI
+07:41:11 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:41:11 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:41:26 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:41:26 [INFO] resolver.omen — LogNewQuestion events: 0
+07:41:26 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:41:26 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:41:27 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:41:29 [INFO] resolver.omen — LogNewAnswer events: 0
+07:41:29 [INFO] resolver.omen — Candidatos a disputar: 0
+07:41:29 [INFO] __main__ — Candidatos a disputar: 0
+07:41:29 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:46:29 [INFO] __main__ — Balance: 5.2056 XDAI
+07:46:29 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:46:30 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:46:45 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:46:45 [INFO] resolver.omen — LogNewQuestion events: 0
+07:46:45 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:46:45 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:46:45 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:46:48 [INFO] resolver.omen — LogNewAnswer events: 0
+07:46:48 [INFO] resolver.omen — Candidatos a disputar: 0
+07:46:48 [INFO] __main__ — Candidatos a disputar: 0
+07:46:48 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:51:48 [INFO] __main__ — Balance: 5.2056 XDAI
+07:51:48 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:51:48 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:52:03 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:52:03 [INFO] resolver.omen — LogNewQuestion events: 0
+07:52:03 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:52:03 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:52:03 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:52:06 [INFO] resolver.omen — LogNewAnswer events: 0
+07:52:06 [INFO] resolver.omen — Candidatos a disputar: 0
+07:52:06 [INFO] __main__ — Candidatos a disputar: 0
+07:52:06 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+07:57:06 [INFO] __main__ — Balance: 5.2056 XDAI
+07:57:06 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+07:57:07 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+07:57:22 [INFO] resolver.omen — Logs totales obtenidos: 3791
+07:57:22 [INFO] resolver.omen — LogNewQuestion events: 0
+07:57:22 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+07:57:22 [INFO] __main__ — Mercados nuevos a evaluar: 0
+07:57:22 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+07:57:26 [INFO] resolver.omen — LogNewAnswer events: 0
+07:57:26 [INFO] resolver.omen — Candidatos a disputar: 0
+07:57:26 [INFO] __main__ — Candidatos a disputar: 0
+07:57:26 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:02:26 [INFO] __main__ — Balance: 5.2056 XDAI
+08:02:26 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:02:26 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:02:43 [INFO] resolver.omen — Logs totales obtenidos: 3791
+08:02:43 [INFO] resolver.omen — LogNewQuestion events: 0
+08:02:43 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:02:43 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:02:43 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:02:47 [INFO] resolver.omen — LogNewAnswer events: 0
+08:02:47 [INFO] resolver.omen — Candidatos a disputar: 0
+08:02:47 [INFO] __main__ — Candidatos a disputar: 0
+08:02:47 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:07:47 [INFO] __main__ — Balance: 5.2056 XDAI
+08:07:47 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:07:47 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:08:03 [INFO] resolver.omen — Logs totales obtenidos: 3795
+08:08:03 [INFO] resolver.omen — LogNewQuestion events: 0
+08:08:03 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:08:03 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:08:04 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:08:07 [INFO] resolver.omen — LogNewAnswer events: 0
+08:08:07 [INFO] resolver.omen — Candidatos a disputar: 0
+08:08:07 [INFO] __main__ — Candidatos a disputar: 0
+08:08:07 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:13:07 [INFO] __main__ — Balance: 5.2056 XDAI
+08:13:07 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:13:07 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:13:22 [INFO] resolver.omen — Logs totales obtenidos: 3795
+08:13:22 [INFO] resolver.omen — LogNewQuestion events: 0
+08:13:22 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:13:22 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:13:22 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:13:25 [INFO] resolver.omen — LogNewAnswer events: 0
+08:13:25 [INFO] resolver.omen — Candidatos a disputar: 0
+08:13:25 [INFO] __main__ — Candidatos a disputar: 0
+08:13:25 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:18:25 [INFO] __main__ — Balance: 5.2056 XDAI
+08:18:25 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:18:26 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:18:40 [INFO] resolver.omen — Logs totales obtenidos: 3797
+08:18:40 [INFO] resolver.omen — LogNewQuestion events: 0
+08:18:40 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:18:40 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:18:40 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:18:43 [INFO] resolver.omen — LogNewAnswer events: 0
+08:18:43 [INFO] resolver.omen — Candidatos a disputar: 0
+08:18:43 [INFO] __main__ — Candidatos a disputar: 0
+08:18:43 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:23:44 [INFO] __main__ — Balance: 5.2056 XDAI
+08:23:44 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:23:44 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:24:00 [INFO] resolver.omen — Logs totales obtenidos: 3797
+08:24:00 [INFO] resolver.omen — LogNewQuestion events: 0
+08:24:00 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:24:00 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:24:00 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:24:03 [INFO] resolver.omen — LogNewAnswer events: 0
+08:24:03 [INFO] resolver.omen — Candidatos a disputar: 0
+08:24:03 [INFO] __main__ — Candidatos a disputar: 0
+08:24:03 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:29:03 [INFO] __main__ — Balance: 5.2056 XDAI
+08:29:03 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:29:04 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:29:18 [INFO] resolver.omen — Logs totales obtenidos: 3797
+08:29:18 [INFO] resolver.omen — LogNewQuestion events: 0
+08:29:18 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:29:18 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:29:19 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:29:22 [INFO] resolver.omen — LogNewAnswer events: 0
+08:29:22 [INFO] resolver.omen — Candidatos a disputar: 0
+08:29:22 [INFO] __main__ — Candidatos a disputar: 0
+08:29:22 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:34:22 [INFO] __main__ — Balance: 5.2056 XDAI
+08:34:22 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:34:23 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:34:37 [INFO] resolver.omen — Logs totales obtenidos: 3797
+08:34:37 [INFO] resolver.omen — LogNewQuestion events: 0
+08:34:37 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:34:37 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:34:37 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:34:40 [INFO] resolver.omen — LogNewAnswer events: 0
+08:34:40 [INFO] resolver.omen — Candidatos a disputar: 0
+08:34:40 [INFO] __main__ — Candidatos a disputar: 0
+08:34:40 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:39:40 [INFO] __main__ — Balance: 5.2056 XDAI
+08:39:40 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:39:41 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:39:56 [INFO] resolver.omen — Logs totales obtenidos: 3797
+08:39:56 [INFO] resolver.omen — LogNewQuestion events: 0
+08:39:56 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:39:56 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:39:56 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:40:00 [INFO] resolver.omen — LogNewAnswer events: 0
+08:40:00 [INFO] resolver.omen — Candidatos a disputar: 0
+08:40:00 [INFO] __main__ — Candidatos a disputar: 0
+08:40:00 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:45:00 [INFO] __main__ — Balance: 5.2056 XDAI
+08:45:00 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:45:00 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:45:15 [INFO] resolver.omen — Logs totales obtenidos: 3797
+08:45:15 [INFO] resolver.omen — LogNewQuestion events: 0
+08:45:15 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:45:15 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:45:15 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:45:18 [INFO] resolver.omen — LogNewAnswer events: 0
+08:45:18 [INFO] resolver.omen — Candidatos a disputar: 0
+08:45:18 [INFO] __main__ — Candidatos a disputar: 0
+08:45:18 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:50:18 [INFO] __main__ — Balance: 5.2056 XDAI
+08:50:18 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:50:19 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:50:35 [INFO] resolver.omen — Logs totales obtenidos: 3797
+08:50:35 [INFO] resolver.omen — LogNewQuestion events: 0
+08:50:35 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:50:35 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:50:35 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:50:38 [INFO] resolver.omen — LogNewAnswer events: 0
+08:50:38 [INFO] resolver.omen — Candidatos a disputar: 0
+08:50:38 [INFO] __main__ — Candidatos a disputar: 0
+08:50:38 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+08:55:38 [INFO] __main__ — Balance: 5.2056 XDAI
+08:55:38 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+08:55:39 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+08:55:53 [INFO] resolver.omen — Logs totales obtenidos: 3797
+08:55:53 [INFO] resolver.omen — LogNewQuestion events: 0
+08:55:53 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+08:55:53 [INFO] __main__ — Mercados nuevos a evaluar: 0
+08:55:53 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+08:55:56 [INFO] resolver.omen — LogNewAnswer events: 0
+08:55:56 [INFO] resolver.omen — Candidatos a disputar: 0
+08:55:56 [INFO] __main__ — Candidatos a disputar: 0
+08:55:56 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:00:56 [INFO] __main__ — Balance: 5.2056 XDAI
+09:00:56 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:00:57 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:01:13 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:01:13 [INFO] resolver.omen — LogNewQuestion events: 0
+09:01:13 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:01:13 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:01:13 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:01:16 [INFO] resolver.omen — LogNewAnswer events: 0
+09:01:16 [INFO] resolver.omen — Candidatos a disputar: 0
+09:01:16 [INFO] __main__ — Candidatos a disputar: 0
+09:01:16 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:06:16 [INFO] __main__ — Balance: 5.2056 XDAI
+09:06:16 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:06:17 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:06:31 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:06:31 [INFO] resolver.omen — LogNewQuestion events: 0
+09:06:31 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:06:31 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:06:31 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:06:34 [INFO] resolver.omen — LogNewAnswer events: 0
+09:06:34 [INFO] resolver.omen — Candidatos a disputar: 0
+09:06:34 [INFO] __main__ — Candidatos a disputar: 0
+09:06:34 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:11:34 [INFO] __main__ — Balance: 5.2056 XDAI
+09:11:34 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:11:35 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:11:49 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:11:50 [INFO] resolver.omen — LogNewQuestion events: 0
+09:11:50 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:11:50 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:11:50 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:11:52 [INFO] resolver.omen — LogNewAnswer events: 0
+09:11:52 [INFO] resolver.omen — Candidatos a disputar: 0
+09:11:52 [INFO] __main__ — Candidatos a disputar: 0
+09:11:52 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:16:52 [INFO] __main__ — Balance: 5.2056 XDAI
+09:16:52 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:16:53 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:17:09 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:17:09 [INFO] resolver.omen — LogNewQuestion events: 0
+09:17:09 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:17:09 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:17:09 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:17:12 [INFO] resolver.omen — LogNewAnswer events: 0
+09:17:12 [INFO] resolver.omen — Candidatos a disputar: 0
+09:17:12 [INFO] __main__ — Candidatos a disputar: 0
+09:17:12 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:22:12 [INFO] __main__ — Balance: 5.2056 XDAI
+09:22:12 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:22:13 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:22:28 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:22:28 [INFO] resolver.omen — LogNewQuestion events: 0
+09:22:28 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:22:28 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:22:28 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:22:31 [INFO] resolver.omen — LogNewAnswer events: 0
+09:22:31 [INFO] resolver.omen — Candidatos a disputar: 0
+09:22:31 [INFO] __main__ — Candidatos a disputar: 0
+09:22:31 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:27:31 [INFO] __main__ — Balance: 5.2056 XDAI
+09:27:31 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:27:32 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:27:47 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:27:47 [INFO] resolver.omen — LogNewQuestion events: 0
+09:27:47 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:27:47 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:27:47 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:27:50 [INFO] resolver.omen — LogNewAnswer events: 0
+09:27:50 [INFO] resolver.omen — Candidatos a disputar: 0
+09:27:50 [INFO] __main__ — Candidatos a disputar: 0
+09:27:50 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:32:50 [INFO] __main__ — Balance: 5.2056 XDAI
+09:32:50 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:32:51 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:33:06 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:33:06 [INFO] resolver.omen — LogNewQuestion events: 0
+09:33:06 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:33:06 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:33:06 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:33:09 [INFO] resolver.omen — LogNewAnswer events: 0
+09:33:09 [INFO] resolver.omen — Candidatos a disputar: 0
+09:33:09 [INFO] __main__ — Candidatos a disputar: 0
+09:33:09 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:38:09 [INFO] __main__ — Balance: 5.2056 XDAI
+09:38:09 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:38:09 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:38:24 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:38:24 [INFO] resolver.omen — LogNewQuestion events: 0
+09:38:24 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:38:24 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:38:24 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:38:26 [INFO] resolver.omen — LogNewAnswer events: 0
+09:38:26 [INFO] resolver.omen — Candidatos a disputar: 0
+09:38:26 [INFO] __main__ — Candidatos a disputar: 0
+09:38:26 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:43:27 [INFO] __main__ — Balance: 5.2056 XDAI
+09:43:27 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:43:27 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:43:43 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:43:43 [INFO] resolver.omen — LogNewQuestion events: 0
+09:43:43 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:43:43 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:43:43 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:43:46 [INFO] resolver.omen — LogNewAnswer events: 0
+09:43:46 [INFO] resolver.omen — Candidatos a disputar: 0
+09:43:46 [INFO] __main__ — Candidatos a disputar: 0
+09:43:46 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:48:46 [INFO] __main__ — Balance: 5.2056 XDAI
+09:48:46 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:48:47 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:49:02 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:49:02 [INFO] resolver.omen — LogNewQuestion events: 0
+09:49:02 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:49:02 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:49:02 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:49:05 [INFO] resolver.omen — LogNewAnswer events: 0
+09:49:05 [INFO] resolver.omen — Candidatos a disputar: 0
+09:49:05 [INFO] __main__ — Candidatos a disputar: 0
+09:49:05 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:54:05 [INFO] __main__ — Balance: 5.2056 XDAI
+09:54:05 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:54:06 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+09:54:06 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+09:54:06 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+09:54:06 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:54:21 [INFO] resolver.omen — Logs totales obtenidos: 3797
+09:54:21 [INFO] resolver.omen — LogNewQuestion events: 0
+09:54:21 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:54:21 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:54:21 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:54:24 [INFO] resolver.omen — LogNewAnswer events: 0
+09:54:24 [INFO] resolver.omen — Candidatos a disputar: 0
+09:54:24 [INFO] __main__ — Candidatos a disputar: 0
+09:54:24 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+09:59:24 [INFO] __main__ — Balance: 5.2056 XDAI
+09:59:24 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+09:59:24 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+09:59:25 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+09:59:25 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+09:59:25 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+09:59:39 [INFO] resolver.omen — Logs totales obtenidos: 3799
+09:59:39 [INFO] resolver.omen — LogNewQuestion events: 0
+09:59:39 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+09:59:39 [INFO] __main__ — Mercados nuevos a evaluar: 0
+09:59:39 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+09:59:42 [INFO] resolver.omen — LogNewAnswer events: 0
+09:59:42 [INFO] resolver.omen — Candidatos a disputar: 0
+09:59:42 [INFO] __main__ — Candidatos a disputar: 0
+09:59:42 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:04:43 [INFO] __main__ — Balance: 5.2056 XDAI
+10:04:43 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:04:44 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:04:44 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:04:44 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:04:44 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:04:59 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:04:59 [INFO] resolver.omen — LogNewQuestion events: 0
+10:04:59 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:04:59 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:04:59 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:05:02 [INFO] resolver.omen — LogNewAnswer events: 0
+10:05:02 [INFO] resolver.omen — Candidatos a disputar: 0
+10:05:02 [INFO] __main__ — Candidatos a disputar: 0
+10:05:02 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:10:03 [INFO] __main__ — Balance: 5.2056 XDAI
+10:10:03 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:10:03 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:10:04 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:10:04 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:10:04 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:10:21 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:10:21 [INFO] resolver.omen — LogNewQuestion events: 0
+10:10:21 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:10:21 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:10:21 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:10:24 [INFO] resolver.omen — LogNewAnswer events: 0
+10:10:24 [INFO] resolver.omen — Candidatos a disputar: 0
+10:10:24 [INFO] __main__ — Candidatos a disputar: 0
+10:10:24 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:15:24 [INFO] __main__ — Balance: 5.2056 XDAI
+10:15:24 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:15:25 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:15:25 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:15:25 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:15:25 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:15:39 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:15:39 [INFO] resolver.omen — LogNewQuestion events: 0
+10:15:39 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:15:39 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:15:39 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:15:42 [INFO] resolver.omen — LogNewAnswer events: 0
+10:15:42 [INFO] resolver.omen — Candidatos a disputar: 0
+10:15:42 [INFO] __main__ — Candidatos a disputar: 0
+10:15:42 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:20:42 [INFO] __main__ — Balance: 5.2056 XDAI
+10:20:42 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:20:43 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:20:43 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:20:43 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:20:43 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:20:58 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:20:58 [INFO] resolver.omen — LogNewQuestion events: 0
+10:20:58 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:20:58 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:20:58 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:21:02 [INFO] resolver.omen — LogNewAnswer events: 0
+10:21:02 [INFO] resolver.omen — Candidatos a disputar: 0
+10:21:02 [INFO] __main__ — Candidatos a disputar: 0
+10:21:02 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:26:02 [INFO] __main__ — Balance: 5.2056 XDAI
+10:26:02 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:26:02 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:26:02 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:26:02 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:26:03 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:26:17 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:26:17 [INFO] resolver.omen — LogNewQuestion events: 0
+10:26:17 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:26:17 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:26:17 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:26:19 [INFO] resolver.omen — LogNewAnswer events: 0
+10:26:19 [INFO] resolver.omen — Candidatos a disputar: 0
+10:26:19 [INFO] __main__ — Candidatos a disputar: 0
+10:26:19 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:31:20 [INFO] __main__ — Balance: 5.2056 XDAI
+10:31:20 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:31:20 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:31:21 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:31:21 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:31:21 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:31:35 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:31:35 [INFO] resolver.omen — LogNewQuestion events: 0
+10:31:35 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:31:35 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:31:35 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:31:38 [INFO] resolver.omen — LogNewAnswer events: 0
+10:31:38 [INFO] resolver.omen — Candidatos a disputar: 0
+10:31:38 [INFO] __main__ — Candidatos a disputar: 0
+10:31:38 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:36:38 [INFO] __main__ — Balance: 5.2056 XDAI
+10:36:38 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:36:39 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:36:39 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:36:39 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:36:39 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:36:53 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:36:53 [INFO] resolver.omen — LogNewQuestion events: 0
+10:36:53 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:36:53 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:36:53 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:36:56 [INFO] resolver.omen — LogNewAnswer events: 0
+10:36:56 [INFO] resolver.omen — Candidatos a disputar: 0
+10:36:56 [INFO] __main__ — Candidatos a disputar: 0
+10:36:56 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:41:56 [INFO] __main__ — Balance: 5.2056 XDAI
+10:41:56 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:41:57 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:41:57 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:41:57 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:41:57 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:42:13 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:42:13 [INFO] resolver.omen — LogNewQuestion events: 0
+10:42:13 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:42:13 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:42:13 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:42:16 [INFO] resolver.omen — LogNewAnswer events: 0
+10:42:16 [INFO] resolver.omen — Candidatos a disputar: 0
+10:42:16 [INFO] __main__ — Candidatos a disputar: 0
+10:42:16 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:47:16 [INFO] __main__ — Balance: 5.2056 XDAI
+10:47:16 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:47:17 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:47:18 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:47:18 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:47:18 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:47:31 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:47:31 [INFO] resolver.omen — LogNewQuestion events: 0
+10:47:31 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:47:31 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:47:31 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:47:33 [INFO] resolver.omen — LogNewAnswer events: 0
+10:47:33 [INFO] resolver.omen — Candidatos a disputar: 0
+10:47:33 [INFO] __main__ — Candidatos a disputar: 0
+10:47:33 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:52:33 [INFO] __main__ — Balance: 5.2056 XDAI
+10:52:33 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:52:34 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:52:34 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:52:34 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:52:34 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:52:48 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:52:48 [INFO] resolver.omen — LogNewQuestion events: 0
+10:52:48 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:52:48 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:52:48 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:52:51 [INFO] resolver.omen — LogNewAnswer events: 0
+10:52:51 [INFO] resolver.omen — Candidatos a disputar: 0
+10:52:51 [INFO] __main__ — Candidatos a disputar: 0
+10:52:51 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+10:57:51 [INFO] __main__ — Balance: 5.2056 XDAI
+10:57:51 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+10:57:52 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+10:57:52 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+10:57:52 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+10:57:52 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+10:58:05 [INFO] resolver.omen — Logs totales obtenidos: 3799
+10:58:05 [INFO] resolver.omen — LogNewQuestion events: 0
+10:58:05 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+10:58:05 [INFO] __main__ — Mercados nuevos a evaluar: 0
+10:58:05 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+10:58:08 [INFO] resolver.omen — LogNewAnswer events: 0
+10:58:08 [INFO] resolver.omen — Candidatos a disputar: 0
+10:58:08 [INFO] __main__ — Candidatos a disputar: 0
+10:58:08 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+11:03:08 [INFO] __main__ — Balance: 5.2056 XDAI
+11:03:08 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+11:03:09 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+11:03:09 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+11:03:09 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+11:03:09 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+11:03:22 [INFO] resolver.omen — Logs totales obtenidos: 3799
+11:03:22 [INFO] resolver.omen — LogNewQuestion events: 0
+11:03:22 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+11:03:22 [INFO] __main__ — Mercados nuevos a evaluar: 0
+11:03:22 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+11:03:25 [INFO] resolver.omen — LogNewAnswer events: 0
+11:03:25 [INFO] resolver.omen — Candidatos a disputar: 0
+11:03:25 [INFO] __main__ — Candidatos a disputar: 0
+11:03:25 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+11:08:25 [INFO] __main__ — Balance: 5.2056 XDAI
+11:08:25 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+11:08:26 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+11:08:26 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+11:08:26 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+11:08:26 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+11:08:40 [INFO] resolver.omen — Logs totales obtenidos: 3799
+11:08:40 [INFO] resolver.omen — LogNewQuestion events: 0
+11:08:40 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+11:08:40 [INFO] __main__ — Mercados nuevos a evaluar: 0
+11:08:40 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+11:08:43 [INFO] resolver.omen — LogNewAnswer events: 0
+11:08:43 [INFO] resolver.omen — Candidatos a disputar: 0
+11:08:43 [INFO] __main__ — Candidatos a disputar: 0
+11:08:43 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+11:13:43 [INFO] __main__ — Balance: 5.2056 XDAI
+11:13:43 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+11:13:44 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+11:13:44 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+11:13:44 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+11:13:44 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+11:13:59 [INFO] resolver.omen — Logs totales obtenidos: 3799
+11:13:59 [INFO] resolver.omen — LogNewQuestion events: 0
+11:13:59 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+11:13:59 [INFO] __main__ — Mercados nuevos a evaluar: 0
+11:13:59 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+11:14:02 [INFO] resolver.omen — LogNewAnswer events: 0
+11:14:02 [INFO] resolver.omen — Candidatos a disputar: 0
+11:14:02 [INFO] __main__ — Candidatos a disputar: 0
+11:14:02 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+11:19:02 [INFO] __main__ — Balance: 5.2056 XDAI
+11:19:02 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+11:19:02 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+11:19:03 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+11:19:03 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+11:19:03 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+11:19:17 [INFO] resolver.omen — Logs totales obtenidos: 3799
+11:19:17 [INFO] resolver.omen — LogNewQuestion events: 0
+11:19:17 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+11:19:17 [INFO] __main__ — Mercados nuevos a evaluar: 0
+11:19:17 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+11:19:20 [INFO] resolver.omen — LogNewAnswer events: 0
+11:19:20 [INFO] resolver.omen — Candidatos a disputar: 0
+11:19:20 [INFO] __main__ — Candidatos a disputar: 0
+11:19:20 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+11:24:20 [INFO] __main__ — Balance: 5.2056 XDAI
+11:24:20 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+11:24:21 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+11:24:21 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+11:24:21 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+11:24:21 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+11:24:36 [INFO] resolver.omen — Logs totales obtenidos: 3799
+11:24:36 [INFO] resolver.omen — LogNewQuestion events: 0
+11:24:36 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+11:24:36 [INFO] __main__ — Mercados nuevos a evaluar: 0
+11:24:36 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+11:24:39 [INFO] resolver.omen — LogNewAnswer events: 0
+11:24:39 [INFO] resolver.omen — Candidatos a disputar: 0
+11:24:39 [INFO] __main__ — Candidatos a disputar: 0
+11:24:39 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+11:29:39 [INFO] __main__ — Balance: 5.1956 XDAI
+11:29:39 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+11:29:40 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+11:29:40 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+11:29:40 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+11:29:40 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+11:29:55 [INFO] resolver.omen — Logs totales obtenidos: 3799
+11:29:55 [INFO] resolver.omen — LogNewQuestion events: 0
+11:29:55 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+11:29:55 [INFO] __main__ — Mercados nuevos a evaluar: 0
+11:29:55 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+11:29:58 [INFO] resolver.omen — LogNewAnswer events: 0
+11:29:58 [INFO] resolver.omen — Candidatos a disputar: 0
+11:29:58 [INFO] __main__ — Candidatos a disputar: 0
+11:29:58 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+11:34:58 [INFO] __main__ — Balance: 5.1956 XDAI
+11:34:58 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+11:34:59 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+11:34:59 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+11:34:59 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+11:34:59 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+11:35:14 [INFO] resolver.omen — Logs totales obtenidos: 3799
+11:35:14 [INFO] resolver.omen — LogNewQuestion events: 0
+11:35:14 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+11:35:14 [INFO] __main__ — Mercados nuevos a evaluar: 0
+11:35:14 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+11:35:17 [INFO] resolver.omen — LogNewAnswer events: 0
+11:35:17 [INFO] resolver.omen — Candidatos a disputar: 0
+11:35:17 [INFO] __main__ — Candidatos a disputar: 0
+11:35:17 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s
+11:40:17 [INFO] __main__ — Balance: 5.1956 XDAI
+11:40:17 [INFO] __main__ — ── CICLO 3: RECLAMAR (3 candidatos)
+11:40:18 [INFO] __main__ —    ✅ Ganada: Will OpenAI publicly announce, on or before April 19, 2026,  → reclamando bond
+11:40:18 [INFO] __main__ —    Historial del receipt: 1 respuesta/s
+11:40:18 [ERROR] __main__ —    Error en claim: ("The function 'claimWinnings' was not found in this ", "contract's abi.")
+11:40:18 [INFO] resolver.omen — Buscando preguntas en Reality.eth (ultimos 500000 bloques)...
+11:40:32 [INFO] resolver.omen — Logs totales obtenidos: 3799
+11:40:32 [INFO] resolver.omen — LogNewQuestion events: 0
+11:40:32 [INFO] resolver.omen — Mercados abiertos sin respuesta: 0
+11:40:32 [INFO] __main__ — Mercados nuevos a evaluar: 0
+11:40:33 [INFO] resolver.omen — Buscando mercados disputables (ultimos 100000 bloques, bond <= 0.50 XDAI)...
+11:40:35 [INFO] resolver.omen — LogNewAnswer events: 0
+11:40:35 [INFO] resolver.omen — Candidatos a disputar: 0
+11:40:35 [INFO] __main__ — Candidatos a disputar: 0
+11:40:35 [INFO] __main__ — Ciclo completado — Respondidos: 0 | Disputados: 0 | Reclamados: 0 | Próximo en 300s

@@ -1,0 +1,229 @@
+{
+  "0xe36d5ff17e6ca83eb405bf76049dad97144fba9ba259fb9a50014e03fbb492ff": {
+    "question": "Will Viktor Orban remain Hungary's prime minister after the 2026 elections?",
+    "answer": "NO",
+    "conf": 0.93,
+    "tx": "2f54d99d8e451d7135656a71be15ef7345f9782f30c0022f188c99c1e2992fde"
+  },
+  "0x6628c94587fcca6b0bc084324a76baafbe0cf46dfaa9880d0b6a9715e870e71a": {
+    "question": "Will Fidesz\u2013KDNP win the most seats in the Hungarian parliamentary election held",
+    "answer": "NO",
+    "conf": 0.95,
+    "tx": "e5df11035afc03978612fe55f4d52cf5942265bf158bd40129483e66aaf4ecd3",
+    "status": "lost"
+  },
+  "0x0345ba9700ba239b06f4c5d8a8b08f0f4cd9c99e9af15e799140d8c2d2ff67cc": {
+    "question": "Will the Florida Gators reach the Final Four in the 2026 NCAA Men's Basketball T",
+    "answer": "UNCERTAIN",
+    "conf": 0.4,
+    "tx": null
+  },
+  "0x22137951cc69d46ea4af79e3a4ee39144a2b5fd08569d7eb0b481f6936db07aa": {
+    "question": "Will any of the stolen KitKat bars from the March 29, 2026 theft in transit from",
+    "answer": "UNCERTAIN",
+    "conf": 0.55,
+    "tx": null
+  },
+  "0xef337f4e4a38e611491902ecd18cde7b95e70bbf79dcd4f0c66b65eb4168fd8d": {
+    "question": "Will Anthropic make an official announcement related to the rumored \u201cClaude Myth",
+    "answer": "UNCERTAIN",
+    "conf": 0.45,
+    "tx": null
+  },
+  "0x16a21d2521093c71c7f62e5e3f5048d514a57f8d703a825b1bf7c3827339c574": {
+    "question": "Will any player finish a single complete round with fewer than 63 strokes during",
+    "answer": "UNCERTAIN",
+    "conf": 0.5,
+    "tx": null
+  },
+  "0x17e97dcf571dfc2348d9d5adba674c39c94e8c647d47cad01512987871966fc9": {
+    "question": "Will a sudden-death playoff be conducted to determine the winner of the 2026 Mas",
+    "answer": "UNCERTAIN",
+    "conf": 0.82,
+    "tx": null
+  },
+  "0xd94c232d2fd0acce2b59a91b14eda7b4b3496da3e33144d827a21402096fe7d2": {
+    "question": "Will the United States government or military under the direction of Donald Trum",
+    "answer": "UNCERTAIN",
+    "conf": 0.4,
+    "tx": null
+  },
+  "0x32c8c83581805e8ef69be8e092459a9fc8f6b7f4ea46dd5392d23914845ff1fb": {
+    "question": "Will the United States engage in a military conflict with Iran by 8pm EST on Apr",
+    "answer": "UNCERTAIN",
+    "conf": 0.92,
+    "tx": null
+  },
+  "0x608cd310bb542627317e226b9a2972ae0522d8aebedfeb7db483111d4dfccd18": {
+    "question": "Will the Muskegon River near Evart, Michigan, reach or exceed major flood stage ",
+    "answer": "YES",
+    "conf": 0.98,
+    "tx": "a3cf3a568906f487d9d8f1ab65ad3c6f309a240f27030bf1f0840f3a3f641c4e",
+    "ts": 1776643455,
+    "claimed": true
+  },
+  "0xfeadfa9edb3cb70e67222e1e572f13be7c1e09353e1ded07cefe9de676d02aa3": {
+    "question": "Will the University of Glasgow research team publicly announce, on or before Apr",
+    "answer": "UNCERTAIN",
+    "conf": 0.85,
+    "tx": null
+  },
+  "0x94689c25edeb5ec18a1b3f29e4d687fae22d4551a6ad259e4c6727293e0d66c3": {
+    "question": "Will Mercedes-Benz publicly announce, on or before April 19, 2026, the official ",
+    "answer": "UNCERTAIN",
+    "conf": 0.82,
+    "tx": null
+  },
+  "0x7d83c8b26d05b90142f7e4691d236e6430177a16d1c61e785a6a1d80d76c5e5e": {
+    "question": "Will Apple publicly reveal, on or before April 19, 2026, any new smart glasses p",
+    "answer": "UNCERTAIN",
+    "conf": 0.72,
+    "tx": null
+  },
+  "0x116ef3563bf6326634d2c8a749b9e495032c4f352d04df5d88295071664149b0": {
+    "question": "Will the 21st Dick Vitale Gala, scheduled for May 1, 2025, in Sarasota, Florida,",
+    "answer": "UNCERTAIN",
+    "conf": 0.4,
+    "tx": null
+  },
+  "0x3a681ecb134f3c41f24071027870277eeacee82926927f1b6ff65fe9e7e262e3": {
+    "question": "Will the Russian Ministry of Defense publicly announce, on or before April 19, 2",
+    "answer": "UNCERTAIN",
+    "conf": 0.85,
+    "tx": null
+  },
+  "0x16c37a7e4b22f5b6624cbaef259dc12ed06c12df76810fea8d43a39698c329bb": {
+    "question": "Will Apple publicly reveal a new smart glasses product (distinct from Vision Pro",
+    "answer": "UNCERTAIN",
+    "conf": 0.45,
+    "tx": null
+  },
+  "0x43f77238d006dd22ffadd7abb422a32889a6e0f24b7e2611c7baabc19ffaea1d": {
+    "question": "Will the Texas Department of State Health Services publicly announce, on or befo",
+    "answer": "UNCERTAIN",
+    "conf": 0.72,
+    "tx": null
+  },
+  "0x35c3f5d9443eb4c01550c0f5b3519515dcd05354733abc10505dfc03c150e182": {
+    "question": "Will the University of Glasgow research team publicly announce, on or before Apr",
+    "answer": "UNCERTAIN",
+    "conf": 0.85,
+    "tx": null
+  },
+  "0x65aa174b3d0e2b330441a509a907549fef64064c3dcb144c4f8f60836d2b34c5": {
+    "question": "Will Apple publicly announce, on or before April 19, 2026, the development or of",
+    "answer": "UNCERTAIN",
+    "conf": 0.82,
+    "tx": null
+  },
+  "0x3e684cce7077af747d4ee67f7c91f54a6838a692907a0e8aa7a1224ffbae48eb": {
+    "question": "Will Lyon County publicly announce, on or before April 19, 2026, that damage to ",
+    "answer": "UNCERTAIN",
+    "conf": 0.72,
+    "tx": null
+  },
+  "0x31cde4112306e643c7f7bc107ce1bf4ef793f04061c15924eeb1e8eb3aee08f7": {
+    "question": "Will Apple officially announce the development or release timeline for display-f",
+    "answer": "UNCERTAIN",
+    "conf": 0.35,
+    "tx": null
+  },
+  "0xb07d46263bb37559c6961fa355c4a34fba2e543568422d718ebd6d6c2ebb20b1": {
+    "question": "Will OpenAI publicly announce, on or before April 19, 2026, the signing of a mul",
+    "answer": "YES",
+    "conf": 0.99,
+    "tx": "695653b0ca85bdf550268a3386f8b1d407bb4b01c89fb27b68bc028688432584",
+    "ts": 1776644545,
+    "claimed": true
+  },
+  "0xccb0b76eec520423b58ef60584fd388f43822a1258885467f761ae597dd1f1c1": {
+    "question": "Will Chinese authorities publicly announce, on or before April 19, 2026, the com",
+    "answer": "UNCERTAIN",
+    "conf": 0.1,
+    "tx": null
+  },
+  "0x2bcfd001becad87df4b6cc733cb049e14d71eccf5c34054ebb2ab12de075afde": {
+    "question": "Will the Alternative for Germany (AfD) party publicly announce, on or before Apr",
+    "answer": "UNCERTAIN",
+    "conf": 0.5,
+    "tx": null
+  },
+  "0xc86970f69815a3f0e32e90df7947a9326d495e53167bdbd7a314b4642c685844": {
+    "question": "Will the Russian Ministry of Defense publicly announce, on or before April 19, 2",
+    "answer": "UNCERTAIN",
+    "conf": 0.85,
+    "tx": null
+  },
+  "0xe99bcb9f477450ade30780cf0c433bab606cde069458160a5711aec2a2fa4bfb": {
+    "question": "Will the University of Glasgow research team publicly announce, on or before Apr",
+    "answer": "UNCERTAIN",
+    "conf": 0.85,
+    "tx": null
+  },
+  "0x072da4f206e249a07a00a5f062c8e97a28172cd4a7491325d27215a73f21f70c": {
+    "question": "Will the European Court of Human Rights publicly announce, on or before April 19",
+    "answer": "UNCERTAIN",
+    "conf": 0.1,
+    "tx": null
+  },
+  "0x409efc6e121f4bb884a1a29b068dcca06ba7dad93c83fabb22c923e5b34dd656": {
+    "question": "Will the claims portal for the NZXT Flex PC rental settlement open to eligible c",
+    "answer": "UNCERTAIN",
+    "conf": 0.4,
+    "tx": null
+  },
+  "0x25f73d03fe7f642584bd1d605d2d3196bd5c4874dfc0741c09dbb04a3f30a7fc": {
+    "question": "Will the University of Glasgow research team publicly announce, on or before Apr",
+    "answer": "UNCERTAIN",
+    "conf": 0.1,
+    "tx": null
+  },
+  "0x3bbb7d044575811c6f2769b9a2e74c2d0d015ddab28387007fe71e84dd064081": {
+    "question": "Will Meta publicly announce, on or before April 19, 2026, the implementation of ",
+    "answer": "UNCERTAIN",
+    "conf": 0.35,
+    "tx": null
+  },
+  "0x2f3c9d84dc2d71f47b07c18e88409976e37522c390be1a02001e9fa8d98691b0": {
+    "question": "Will Microsoft publicly announce, on or before April 19, 2026, a reduction in th",
+    "answer": "UNCERTAIN",
+    "conf": 0.82,
+    "tx": null
+  },
+  "0x9fc5ac4a2dfa4bcf1c0229a6b90f929ea2d2d42cc2b9a3713654ee522ea2eab8": {
+    "question": "Will the International Energy Agency (IEA) publicly announce, on or before April",
+    "answer": "UNCERTAIN",
+    "conf": 0.62,
+    "tx": null
+  },
+  "0xf229a6b06a018b580650960155c1646ff61d8e790afe0e6fce168dd9faded33d": {
+    "question": "Will the UK Department of Health and Social Care, on or before April 19, 2026, p",
+    "answer": "UNCERTAIN",
+    "conf": 0.75,
+    "tx": null
+  },
+  "0x79a15ae78f83381a2ee0d80950d475dbfea7ad51a83f6c845bf73a63c36ee57e": {
+    "question": "Will Chinese authorities publicly announce, on or before April 19, 2026, the com",
+    "answer": "UNCERTAIN",
+    "conf": 0.5,
+    "tx": null
+  },
+  "0xc08f1a606373de696d92c4b3a4c0a5e5ec5f94a59bb69208728e55721eada515": {
+    "question": "Will the FCC publicly announce, on or before April 19, 2026, the adoption of a r",
+    "answer": "UNCERTAIN",
+    "conf": 0.82,
+    "tx": null
+  },
+  "0x7e3a0d6237e39cdda7915d4c243107e838de34bb50784ecb703c198e08ad263b": {
+    "question": "Will Microstrategy announce a Bitcoin purchase April 7-13?",
+    "answer": "UNCERTAIN",
+    "conf": 0.92,
+    "tx": null
+  },
+  "0xa4086388e67144027fffa218b2585a9a3decd9f7abbf593f282bf24e8732a860": {
+    "question": "MicroStrategy announces >1000 BTC purchase April 7-13?",
+    "answer": "UNCERTAIN",
+    "conf": 0.72,
+    "tx": null
+  }
+}
